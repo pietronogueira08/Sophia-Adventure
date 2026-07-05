@@ -1,0 +1,18 @@
+{
+  "name": "sophia-adventure",
+  "version": "1.0.0",
+  "description": "Sophia Adventure — jogo de plataforma 2D em que uma médica enfrenta vírus e bactérias, com minigames médicos ao fim de cada fase.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}
